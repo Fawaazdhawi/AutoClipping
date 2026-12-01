@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.vite/
+npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.*
+
+# Runtime Data, Exports, Uploads & Local Settings (contains API keys)
+backend/data/
+
+# Large Local Binaries (FFmpeg / FFprobe)
+backend/bin/*.exe
+backend/bin/ffmpeg
+backend/bin/ffprobe
+
+# Media files
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

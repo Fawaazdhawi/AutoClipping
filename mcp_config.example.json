@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autoclipping": {
+      "command": "D:\\AutoClipping\\backend\\.venv\\Scripts\\python.exe",
+      "args": ["D:\\AutoClipping\\backend\\mcp_server.py"]
+    }
+  }
+}
